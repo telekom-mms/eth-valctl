@@ -13,7 +13,7 @@
     "@ledgerhq/hw-app-eth": "^7.10.0",
     "@ledgerhq/hw-transport-node-hid": "^6.33.5",
     "@safe-global/api-kit": "^5.0.3",
-    "@safe-global/protocol-kit": "^8.0.7",
+    "@safe-global/protocol-kit": "^9.0.0",
     "@safe-global/types-kit": "^4.0.1",
     "chalk": "^6.0.1",
     "commander": "^15.0.0",
